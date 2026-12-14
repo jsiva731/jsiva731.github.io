@@ -1,7 +1,7 @@
 ---
 title: "Undergraduate Teaching Assistant"
 collection: teaching
-type:
+type: School of Mathematics and Statistics
 permalink: /teaching/undergradTA
 venue: "Carleton University"
 date: 2020-09-01 -- 2022-12-13
